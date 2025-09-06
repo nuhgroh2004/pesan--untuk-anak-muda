@@ -548,28 +548,28 @@ class EncryptedMessage {
             });
         }, 200);
 
-        // Motivation text lines (exactly as requested)
+        // Motivation text lines for everyone
         const motivationLines = [
-            "menjadi mahasiswa adalah privilege",
-            "keistimewaan yang tak semua anak muda diberkahi kesempatan",
-            "kalian adalah bagain dari 35% anak muda seusia kalian yang bisa merasakan bangku perkuliah",
-            "itu adalah kenikmatan sekaligus tanggung jawab",
-            "karna kalian adalah mahasiswa",
-            "MAHA DARI SISWA",
-            "KARNA KALIAN ADALAH GADJAH MADA MUDA",
-            "GENERASI PENERUS BANGSA"
+            "mimpi itu gratis, maka ambillah yang paling tinggi",
+            "jika kamu takut untuk memulai, percayalah itu hanya ada dikepalamu",
+            "karna dunia tidak peduli siapa kamu",
+            "jangan biarkan siapapun meragukan kemampuan mu",
+            "kamu bisa menjadi apapun yang kamu inginkan",
+            "JIWA KUAT, PRIBADI BERDAYA",
+            "MASA DEPAN ADA DI TANGAN ORANG HEBAT SEPERTI MU",
+            "WUJUDKAN IMPIAN, RAIH BINTANG SETINGGI LANGIT"
         ];
 
         // Encouraging words to show after main text (all at once)
         const encouragingText = `
-            Tetap semangat dalam menjalani perkuliahan!
-            Setiap tantangan adalah kesempatan untuk berkembang.
-            Jadilah mahasiswa yang tidak hanya pintar, tapi juga berkarakter.
-            Masa depan bangsa ada di tangan kalian. 
-            Belajarlah dengan tekun, berkarya dengan ikhlas.
-            Raih prestasi setinggi-tingginya.
+            Percayalah pada kemampuan diri sendiri!
+            Setiap langkah kecil adalah progres menuju kesuksesan.
+            Jadilah pribadi yang menginspirasi generasi selanjutnya.
+            Kamu memiliki kekuatan untuk mengubah dunia.
+            Terus berjuang, terus berkarya, terus bersinar.
+            Tidak ada yang mustahil bagi mereka yang berani bermimpi.
 
-            By Humas dan Publikasi KASTAGAMA
+            by orang orang baik :)
         `;
 
         let currentLineIndex = 0;
